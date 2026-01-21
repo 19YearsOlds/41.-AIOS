@@ -1,2 +1,7 @@
-# 41.-AIOS
-AIOS is an AI-powered operating system that integrates intelligent automation, adaptive interfaces, and smart task management. It leverages machine learning to optimize workflows, personalize user experiences, and enable seamless interaction between humans and digital environments, redefining next-generation computing.
+# AIOS - AI Operating System
+
+AI replaces the kernel.
+Processes are agents.
+Policies replace rules.
+
+This is a research-grade architecture, not a real OS.
